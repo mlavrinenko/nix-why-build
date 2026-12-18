@@ -118,6 +118,7 @@ scopes:
     - ".config/nextest.toml"
     - "flake.nix"
     - "flake.lock"
+    - "nix/dev/**"
     - ".mmz/config.yaml"
 
 on_hit: "mmz: skipped {cache:command} (inputs unchanged)"

@@ -1,0 +1,17 @@
+name: Nix cache
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: ~
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    uses: mlavrinenko/.github/.github/workflows/nix-cache.yml@v1
+    with:
+      packages: default static
+    secrets:
+      CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
